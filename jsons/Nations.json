@@ -531,5 +531,265 @@
 		"uniqueName": "the oldest center of Orthodox Christianity and major producers of Arabica coffee",
 		"uniques": ["[+100 Faith, +100 Production]"],
 		"cities": ["Etiopia"]
+	},
+	{
+		"name": "Fiji",
+		"leaderName": "Human",
+		"adjective": ["Fiji"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Fiji"]
+	},
+	{
+		"name": "Filipina",
+		"leaderName": "Human",
+		"adjective": ["Filipina"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Filipina"]
+	},
+	{
+		"name": "Finlandia",
+		"leaderName": "Human",
+		"adjective": ["Finlandia"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Finlandia"]
+	},
+	{
+		"name": "Gabon",
+		"leaderName": "Human",
+		"adjective": ["Gabon"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Gabon"]
+	},
+	{
+		"name": "Gambia",
+		"leaderName": "Human",
+		"adjective": ["Gambia"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Gambia"]
+	},
+	{
+		"name": "Ghana",
+		"leaderName": "Human",
+		"adjective": ["Ghana"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Ghana"]
+	},
+	{
+		"name": "Georgia",
+		"leaderName": "Human",
+		"adjective": ["Georgia"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Georgia"]
+	},
+	{
+		"name": "Grenada",
+		"leaderName": "Human",
+		"adjective": ["Grenada"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Grenada"]
+	},
+	{
+		"name": "Guatemala",
+		"leaderName": "Human",
+		"adjective": ["Guatemala"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Guatemala"]
+	},
+	{
+		"name": "Guinea",
+		"leaderName": "Human",
+		"adjective": ["Guinea"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Guinea"]
+	},
+	{
+		"name": "Guinea-Bissau",
+		"leaderName": "Human",
+		"adjective": ["Guinea-Bissau"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Guinea-Bissau"]
+	},
+	{
+		"name": "Guinea Khatulistiwa",
+		"leaderName": "Human",
+		"adjective": ["Guinea Khatulistiwa"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Guinea Khatulistiwa"]
+	},
+	{
+		"name": "Guyana",
+		"leaderName": "Human",
+		"adjective": ["Guyana"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Guyana"]
+	},
+	{
+		"name": "Haiti",
+		"leaderName": "Human",
+		"adjective": ["Haiti"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Haiti"]
+	},
+	{
+		"name": "Honduras",
+		"leaderName": "Human",
+		"adjective": ["Honduras"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Honduras"]
+	},
+	{
+		"name": "Hungaria",
+		"leaderName": "Human",
+		"adjective": ["Hungaria"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Hungaria"]
+	},
+	{
+		"name": "India",
+		"leaderName": "Human",
+		"adjective": ["India"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["India"]
+	},
+	{
+		"name": "Indonesia",
+		"leaderName": "Human",
+		"adjective": ["Indonesia"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Indonesia"]
+	},
+	{
+		"name": "Inggris",
+		"leaderName": "Human",
+		"adjective": ["Inggris"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Inggris"]
+	},
+	{
+		"name": "Irak",
+		"leaderName": "Human",
+		"adjective": ["Irak"],
+		"startBias": ["Mountain", "Avoid [Coast]"],
+		"preferredVictoryType": "Time",
+		
+		"outerColor": [16,16,16],
+		"innerColor": [255,200,200],
+		"uniqueName": "Cultured and religious",
+		"uniques": ["[+100 Culture, +100 Faith]"],
+		"cities": ["Irak"]
 	}
 ]
